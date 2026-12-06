@@ -8,6 +8,7 @@ Witching Gadgets : Patched (Forked by Thenemex)
 - Using the new prefix system should* remove the crash happening when using items from this mod with scripts from MineTweaker
 - Cutting Table used to crash with some forbidden items put in with hoppers and other means
 - Cutting Table used to duplicate gems with Golems and other means
+- Sauna Stone now works correctly and give the Thaumic Ward effect while standing in its area of effect
 ### New features :
 - Removed the prefixes "WG_" and "item.WG_" in front of item IDs
 - Switching from official Witching Gagdets to this one will automatically remap the already existing items in your world and won't delete them !
